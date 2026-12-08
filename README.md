@@ -73,9 +73,9 @@
 <h2 align="center">⚡ ◄ 𝓡𝓮𝓬𝓮𝓷𝓽 𝓐𝓬𝓽𝓲𝓿𝓲𝓽𝔂 ► ⚡</h2>
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#14](https://github.com/Yarkis01/Aethra/pull/14) in [Yarkis01/Aethra](https://github.com/Yarkis01/Aethra)
-2. 💪 Opened PR [#14](https://github.com/Yarkis01/Aethra/pull/14) in [Yarkis01/Aethra](https://github.com/Yarkis01/Aethra)
-3. 🎉 Merged PR [#13](https://github.com/Yarkis01/Aethra/pull/13) in [Yarkis01/Aethra](https://github.com/Yarkis01/Aethra)
+1. 🎉 Merged PR [#15](https://github.com/Yarkis01/Aethra/pull/15) in [Yarkis01/Aethra](https://github.com/Yarkis01/Aethra)
+2. 💪 Opened PR [#15](https://github.com/Yarkis01/Aethra/pull/15) in [Yarkis01/Aethra](https://github.com/Yarkis01/Aethra)
+3. 🎉 Merged PR [#14](https://github.com/Yarkis01/Aethra/pull/14) in [Yarkis01/Aethra](https://github.com/Yarkis01/Aethra)
 <!--END_SECTION:activity-->
 
 <br />
